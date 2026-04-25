@@ -1,0 +1,46 @@
+@keyframes breathe {
+
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.8;
+  }
+
+  50% {
+    transform: scale(1.05);
+    opacity: 1;
+  }
+}
+
+@keyframes float {
+
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+.animate-breathe {
+  animation: breathe 8s ease-in-out infinite;
+}
+
+.animate-float {
+  animation: float 12s ease-in-out infinite;
+}
+
+.bg-spa-gradient {
+  background: radial-gradient(circle at center, #f3e5f5 0%, #e0f2f1 100%);
+}
+
+.input-glow:focus {
+  box-shadow: 0 0 15px rgba(110, 48, 232, 0.15);
+  border-color: rgba(110, 48, 232, 0.3);
+}
+
+.bg-premium-gradient {
+  background: radial-gradient(circle at top right, #f5f3ff 0%, #e1fff8 50%, #fdf2e8 100%);
+}
